@@ -9,7 +9,7 @@ point_ids:
   - 252
 images:
   - /wp-content/uploads/2021/08/DSC04337.jpg
-  - /wp-content/uploads/2021/08/DSC04339-rotated.jpg
+  - /wp-content/uploads/2021/08/DSC04339.jpg
 ecoregion: "Temperate broadleaf and mixed forests"
 summary: "Warra Tall Eucalypt site was established as a Long-term Ecological Research site in 1998. Warra is dominated by Eucalyptus obliqua forest and is the focus of multi-disciplinary research into the ecological processes of these unique ecosystems. Warra has some of the tallest and largest flowering forests on Earth, and is home to a range of Southern Hemisphere rainforest plants, Tasmanian Devils, Platypus, Echidna, Cockatoos, and Wallabies. The site has experienced significant fires in recent years. The establishment of acoustic sensors in these systems will provide a record for post-fire recovery."
 ---

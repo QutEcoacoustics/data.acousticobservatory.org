@@ -8,9 +8,9 @@ point_ids:
   - 127
   - 128
 images:
-  - /wp-content/uploads/2021/08/Dry-A-E-rotated.jpg
-  - /wp-content/uploads/2021/08/Dry-B-Sensor-rotated.jpg
-  - /wp-content/uploads/2021/08/Wet-B-E-rotated.jpg
+  - /wp-content/uploads/2021/08/Dry-A-E.jpg
+  - /wp-content/uploads/2021/08/Dry-B-Sensor.jpg
+  - /wp-content/uploads/2021/08/Wet-B-E.jpg
 ecoregion: "Tropical and subtropical grasslands, savannas and shrublands"
 summary: "Moorrinya National Park protects rare species such as the Square-tailed Kite, Squatter Pigeon and Julia Creek Dunnart which inhabit the Desert Upland plains which are covered in open eucalypt, paperbark and acacia woodlands and grasslands."
 ---

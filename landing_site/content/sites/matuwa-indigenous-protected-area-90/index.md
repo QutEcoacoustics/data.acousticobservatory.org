@@ -8,8 +8,8 @@ point_ids:
   - 359
   - 360
 images:
-  - /wp-content/uploads/2021/08/20210727_143739-rotated.jpg
-  - /wp-content/uploads/2021/08/20210729_082505-rotated.jpg
+  - /wp-content/uploads/2021/08/20210727_143739.jpg
+  - /wp-content/uploads/2021/08/20210729_082505.jpg
 ecoregion: "Deserts and xeric shrubland"
 summary: "Matuwa IPA covers 596,642 hectares of the Martu people's Native Title land. Matuwa and Kurrara Kurrara are in the Murchison and Gascoyne bioregions on the southern edge of the Little Sandy Desert. Matuwa and Kurrara Kurrara are made up of yapu yapu (rocky country), rirrau (stony country), tali and parada (sand dune country) and jul jul (mulga forest)."
 ---

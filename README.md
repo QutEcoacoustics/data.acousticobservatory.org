@@ -62,7 +62,7 @@ Link integrity is verified with [htmltest](https://github.com/wjdp/htmltest) —
 
 ## Prerequisites
 
-- [Hugo extended](https://gohugo.io/installation/) v0.110+
+- [Hugo extended](https://gohugo.io/installation/) v0.155.3+ (for image metadata used by the galleries)
 - [Git LFS](https://git-lfs.com/) (for image assets)
 - [Node.js](https://nodejs.org/) (optional — used for batch content scripts only)
 

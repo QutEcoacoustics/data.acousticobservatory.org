@@ -8,9 +8,9 @@ point_ids:
   - 155
   - 156
 images:
-  - /wp-content/uploads/2021/08/Dry-A_West-rotated.jpg
-  - /wp-content/uploads/2021/08/Wet-A_Sensor-rotated.jpg
-  - /wp-content/uploads/2021/08/Wet-B_South-rotated.jpg
+  - /wp-content/uploads/2021/08/Dry-A_West.jpg
+  - /wp-content/uploads/2021/08/Wet-A_Sensor.jpg
+  - /wp-content/uploads/2021/08/Wet-B_South.jpg
 ecoregion: "Tropical and subtropical moist broadleaf forests"
 summary: "Paluma Range National Park contains Jourama Falls, Crystal Creek and Lake Paluma. The park lies within the Paluma Important Bird Area (IBA), as it is a southern outlier for many species and contains a significant population of the vulnerable Southern Cassowary."
 ---

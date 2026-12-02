@@ -37,7 +37,7 @@ type: "participants"
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"backgroundColor":"very-light-gray"} -->
-<p class="has-background has-very-light-gray-background-color">The A2O gives landowners and managers the opportunity to participate in a nationally significant scientific project that will expand our understanding of Australia’s rich and diverse ecosystems. To get involved, please <a href="/contact/"><strong>contact</strong></a> the Australian Acoustic Observatory (A2O). For a summary of the project, download the <a href="/wp-content/uploads/2018/12/australian-acoustic-observatory-brochure_dec20181.pdf"><strong>A2O brochure</strong></a>.</p>
+<p class="has-background has-very-light-gray-background-color">The A2O gives landowners and managers the opportunity to participate in a nationally significant scientific project that will expand our understanding of Australia’s rich and diverse ecosystems. To get involved, please <a href="/contact/"><strong>contact</strong></a> the Australian Acoustic Observatory (A2O). For a summary of the project, download the <a href="/wp-content/uploads/2018/12/australian-acoustic-observatory-brochure_dec2018.pdf"><strong>A2O brochure</strong></a>.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns -->

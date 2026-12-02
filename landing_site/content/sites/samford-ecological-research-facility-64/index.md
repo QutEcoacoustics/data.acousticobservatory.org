@@ -9,7 +9,7 @@ point_ids:
   - 256
 images:
   - /wp-content/uploads/2019/06/IMG_20190422_130225300_HDR.jpg
-  - /wp-content/uploads/2019/06/IMG_20190422_141751601.jpg
+  - /wp-content/uploads/2019/04/img_20190422_141751601.jpg
   - /wp-content/uploads/2019/06/thumbnail_DJI_0021.jpg
   - /wp-content/uploads/2019/06/Murdannia-graminea-a-perennial-herb-found-in-the-1-ha-Samford-SuperSite.jpg
   - /wp-content/uploads/2019/06/asn_SEQP_veg_lai_samford_transect4_30m_20141111.jpg

@@ -8,7 +8,7 @@ point_ids:
   - 387
   - 388
 images:
-  - /wp-content/uploads/2021/08/20190828_135058-rotated.jpg
+  - /wp-content/uploads/2021/08/20190828_135058.jpg
   - /wp-content/uploads/2021/08/IMG_20190828_142336.jpg
   - /wp-content/uploads/2021/08/IMG_20190828_142427.jpg
   - /wp-content/uploads/2021/08/IMG_20190828_150837.jpg

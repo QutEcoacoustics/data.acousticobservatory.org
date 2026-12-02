@@ -10,10 +10,10 @@ point_ids:
 images:
   - /wp-content/uploads/2021/08/IMG_3285.jpg
   - /wp-content/uploads/2021/08/IMG_3344.jpg
-  - /wp-content/uploads/2021/08/IMG_1081-rotated.jpg
-  - /wp-content/uploads/2021/08/IMG_1085.jpg
-  - /wp-content/uploads/2021/08/IMG_1098-rotated.jpg
-  - /wp-content/uploads/2021/08/IMG_1101-rotated.jpg
+  - /wp-content/uploads/2019/10/IMG_1081.jpg
+  - /wp-content/uploads/2019/10/IMG_1085.jpg
+  - /wp-content/uploads/2019/10/IMG_1098.jpg
+  - /wp-content/uploads/2019/10/IMG_1101.jpg
 ecoregion: "Temperate broadleaf and mixed forests"
 summary: "Cape Barren Island (truwana) is owned and managed by Traditional Owners. The island lies off the north-east coast of Tasmania and has untouched wetlands and forested areas."
 ---

@@ -10,7 +10,7 @@ point_ids:
 images:
   - /wp-content/uploads/2021/07/PXL_20210226_043143215.jpg
   - /wp-content/uploads/2021/07/PXL_20210226_050421568.jpg
-  - /wp-content/uploads/2021/07/PXL_20210226_041832687-rotated.jpg
+  - /wp-content/uploads/2021/07/PXL_20210226_041832687.jpg
 ecoregion: "Deserts and xeric shrublands"
 summary: "Arkaba Conservancy is a private conservation reserve in the Flinders Ranges. The vegetation is dominated by Casuarina and Cypress Pine, and River Red Gum along creek lines. Local landforms include high ranges and plateaus, gorges, valleys and floodplains."
 ---

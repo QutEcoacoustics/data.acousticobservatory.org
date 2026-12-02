@@ -8,9 +8,9 @@ point_ids:
   - 115
   - 116
 images:
-  - /wp-content/uploads/2021/08/North-359-9-rotated.jpg
-  - /wp-content/uploads/2021/08/Sensor-setup-341-4-rotated.jpg
-  - /wp-content/uploads/2021/08/South-300-7-rotated.jpg
+  - /wp-content/uploads/2021/08/North-359-9.jpg
+  - /wp-content/uploads/2021/08/Sensor-setup-341-4.jpg
+  - /wp-content/uploads/2021/08/South-300-7.jpg
 ecoregion: "Tropical and subtropical moist broadleaf forests"
 summary: "Bowling Green Bay National Park covers 57,900 ha of coastal and mountainous country, ranging from mangroves to montane rainforests. The national park includes a Ramsar-listed wetland that provides significant habitat for waterfowl. At least 30 bird species migrate to the park each summer."
 ---

@@ -9,7 +9,7 @@ point_ids:
   - 8
 images:
   - /wp-content/uploads/2020/12/AcousticMonitor_SwanLake_Wet3.jpg
-  - /wp-content/uploads/2020/12/AcousticMonitor_SwanLake_Dry3-5-rotated.jpg
+  - /wp-content/uploads/2020/12/AcousticMonitor_SwanLake_Dry3-5.jpg
   - /wp-content/uploads/2020/12/AcousticMonitor_SwanLake_Dry3_crop.jpg
 ecoregion: "Deserts and xeric shrublands"
 summary: "Bon Bon Station Reserve is a former sheep property in the Stony Plains and Gawler Bioregions of South Australia. Bon Bon has diverse vegetation communities and land systems including the buckshot plains, mulga and western myall woodlands, salt bush and blue bush shrub lands, sand dunes and salt lakes."

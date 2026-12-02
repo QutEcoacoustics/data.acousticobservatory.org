@@ -13,7 +13,7 @@ url: "/partners/"
 
 <div class="partner-gallery">
   <figure>
-    <img src="/wp-content/uploads/2019/06/Queensland-University-of-Technology.jpg" alt="Queensland University of Technology">
+    <img src="/wp-content/uploads/2019/04/qut_square_cmyk.jpg" alt="Queensland University of Technology">
   </figure>
   <figure>
     <img src="/wp-content/uploads/2019/06/birdlife.png" alt="BirdLife Australia">
@@ -22,13 +22,13 @@ url: "/partners/"
     <img src="/wp-content/uploads/2019/06/Charles-Sturt-University.jpg" alt="Charles Sturt University">
   </figure>
   <figure>
-    <img src="/wp-content/uploads/2019/06/University-of-New-England.png" alt="University of New England">
+    <img src="/wp-content/uploads/2019/06/une-e1561119549805.png" alt="University of New England">
   </figure>
   <figure>
-    <img src="/wp-content/uploads/2019/06/James-Cook-University-2.png" alt="James Cook University">
+    <img src="/wp-content/uploads/2019/06/James-Cook-University-1.png" alt="James Cook University">
   </figure>
   <figure>
-    <img src="/wp-content/uploads/2019/06/University-of-Queensland.jpg" alt="University of Queensland">
+    <img src="/wp-content/uploads/2019/05/UQ-logo-2.jpg" alt="University of Queensland">
   </figure>
   <figure>
     <img src="/wp-content/uploads/2019/06/TERN.png" alt="Terrestrial Ecosystem Research Network">

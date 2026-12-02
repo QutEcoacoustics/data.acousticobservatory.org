@@ -2,6 +2,14 @@ baseURL: 'https://acousticobservatory.org/'
 languageCode: en-au
 title: Australian Acoustic Observatory | A2O
 refLinksErrorLevel: ERROR
+module:
+  mounts:
+    # Keep the default assets mount when defining custom mounts.
+    - source: assets
+      target: assets
+    # Let templates inspect static images' EXIF orientation for correct gallery dimensions.
+    - source: static
+      target: assets/static
 markup:
   goldmark:
     renderer:

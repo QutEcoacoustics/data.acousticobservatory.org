@@ -8,10 +8,10 @@ point_ids:
   - 59
   - 60
 images:
-  - /wp-content/uploads/2021/06/DRY-A-N-rotated.jpg
-  - /wp-content/uploads/2021/06/WET-A-S-rotated.jpg
-  - /wp-content/uploads/2021/06/WET-B-E-rotated.jpg
-  - /wp-content/uploads/2021/06/DRY-A-SENSOR-rotated.jpg
+  - /wp-content/uploads/2021/06/DRY-A-N.jpg
+  - /wp-content/uploads/2021/06/WET-A-S.jpg
+  - /wp-content/uploads/2021/06/WET-B-E.jpg
+  - /wp-content/uploads/2021/06/DRY-A-SENSOR.jpg
 ecoregion: "Temperate broadleaf and mixed forests"
 summary: "Tarcutta Hills protects 432 ha of intact grassy White Box woodlands. Tarcutta Hills provides habitat for threatened woodland bird communities including the Swift Parrot (Lathamus discolor)."
 ---

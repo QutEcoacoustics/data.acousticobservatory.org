@@ -8,9 +8,9 @@ point_ids:
   - 315
   - 316
 images:
-  - /wp-content/uploads/2021/08/IMG_0266-rotated.jpg
+  - /wp-content/uploads/2021/08/IMG_0266.jpg
   - /wp-content/uploads/2021/08/IMG_3150.jpg
-  - /wp-content/uploads/2021/08/IMG_0225-rotated.jpg
+  - /wp-content/uploads/2021/08/IMG_0225.jpg
 ecoregion: "Deserts and xeric shrublands"
 summary: "Sturt National Park is a very large reserve of 3253 km² that includes the dingo fence and a reintroduction site for regionally extinct mammals."
 ---

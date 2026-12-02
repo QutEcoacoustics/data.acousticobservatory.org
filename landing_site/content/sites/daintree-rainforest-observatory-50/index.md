@@ -11,7 +11,7 @@ images:
   - /wp-content/uploads/2019/06/About-to-ascend-the-crane_Logos.jpg
   - /wp-content/uploads/2019/06/CanopyCrane-c-BirgitKuehn_Logos.jpg
   - /wp-content/uploads/2019/06/DSC_0138_Logos.jpg
-  - /wp-content/uploads/2019/06/DSC02008_Logos.jpg
+  - /wp-content/uploads/2019/05/DSC02008_Logos.jpg
   - /wp-content/uploads/2019/06/dro_1.jpg
 ecoregion: "Tropical and subtropical moist broadleaf forests"
 summary: "The Daintree Rainforest Observatory (DRO) is located 120 km north of Cairns on Cape Tribulation. The site hosts part of the Daintree Rainforest SuperSite for the Terrestrial Ecosystem Research Network. The DRO includes long-term monitoring sites, a canopy crane and extensive research and teaching infrastructure. It is situated adjacent to the World Heritage-listed Daintree National Park and is home to many endemic tropical plant and animal species."

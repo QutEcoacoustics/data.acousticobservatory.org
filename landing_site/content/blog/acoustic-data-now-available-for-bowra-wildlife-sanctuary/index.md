@@ -16,7 +16,7 @@ url: "/2020/01/16/acoustic-data-now-available-for-bowra-wildlife-sanctuary/"
 aliases:
   - "/blog-2/acoustic-data-now-available-for-bowra-wildlife-sanctuary/"
 images:
-  - "/wp-content/uploads/2019/10/IMG_20190812_164116521-1.jpg"
+  - "/wp-content/uploads/2019/10/IMG_20190812_164116521.jpg"
   - "/wp-content/uploads/2019/10/20190814_075921.jpg"
 image_layout:
   - [[1], [2]]

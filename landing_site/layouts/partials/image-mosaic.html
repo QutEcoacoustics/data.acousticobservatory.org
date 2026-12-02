@@ -32,7 +32,7 @@
       {{- range .columns }}
         {{- $heightTotal := 0.0 -}}
         {{- range .images }}
-          {{- $dimensions := imageConfig (printf "static%s" .) -}}
+          {{- $dimensions := partial "image-dimensions.html" . -}}
           {{- $ratio := div (float $dimensions.Width) $dimensions.Height -}}
           {{- $heightTotal = add $heightTotal (div 1.0 $ratio) -}}
         {{- end -}}
@@ -46,7 +46,7 @@
             {{- $heightTotal := .heightTotal -}}
             {{- range .images }}
               {{- $src := . -}}
-              {{- $dimensions := imageConfig (printf "static%s" $src) -}}
+              {{- $dimensions := partial "image-dimensions.html" $src -}}
               {{- $ratio := div (float $dimensions.Width) $dimensions.Height -}}
               <figure style="--image-height-weight: {{ div (div 1.0 $ratio) $heightTotal }};">
                 <img src="{{ $src }}" alt="{{ $.title }}" width="{{ $dimensions.Width }}" height="{{ $dimensions.Height }}" loading="lazy">

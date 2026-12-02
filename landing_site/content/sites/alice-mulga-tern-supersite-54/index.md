@@ -8,10 +8,10 @@ point_ids:
   - 215
   - 216
 images:
-  - /wp-content/uploads/2019/10/ALIC_tower_Logos-1.png
-  - /wp-content/uploads/2019/10/ALIC_2014_JC_07560small_Logos-1.jpg
-  - /wp-content/uploads/2019/10/ALIC_2012_site_130520121715_Logos-1.jpg
-  - /wp-content/uploads/2019/10/ALIC_flux_IMG_6659_Logos-1.jpg
+  - /wp-content/uploads/2019/10/ALIC_tower_Logos.png
+  - /wp-content/uploads/2019/05/ALIC_2014_JC_07560small_Logos.jpg
+  - /wp-content/uploads/2019/10/ALIC_2012_site_130520121715_Logos.jpg
+  - /wp-content/uploads/2019/10/ALIC_flux_IMG_6659_Logos.jpg
 ecoregion: "Deserts and xeric shrublands"
 summary: "The Alice Mulga TERN SuperSite is located on Pine Hill Cattle Station approximately 200 km north of Alice Springs, Northern Territory. It lies in the expansive arid and semi-arid portion of mainland Australia that receives less than 500 mm of annual rainfall. The site includes Mulga woodland, hummock grassland, and River Red Gum forest. The SuperSite Core 1 ha is located in a dense Mulga woodland (cover 70–80%)."
 ---

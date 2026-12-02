@@ -25,11 +25,11 @@ url: "/affiliated-researchers/"
     <figcaption>Dr Berndt Janse Van Rensburg (UQ)</figcaption>
   </figure>
   <figure>
-    <a href="https://www.csu.edu.au/research/ilws/team/profiles/members/gary-luck" target="_blank" rel="noopener"><img src="/wp-content/uploads/2017/08/garyluck1.png?w=150" alt="Professor Gary Luck (CSU)" width="150" height="150" /></a>
+    <a href="https://www.csu.edu.au/research/ilws/team/profiles/members/gary-luck" target="_blank" rel="noopener"><img src="/wp-content/uploads/2017/08/garyluck.png?w=150" alt="Professor Gary Luck (CSU)" width="150" height="150" /></a>
     <figcaption>Professor Gary Luck (CSU)</figcaption>
   </figure>
   <figure>
-    <a href="https://www.csu.edu.au/research/ilws/team/profiles/members/dale-nimmo" target="_blank" rel="noopener"><img src="/wp-content/uploads/2017/08/dale-nimmo1.jpg?w=150" alt="Dr Dale Nimmo (CSU)" width="150" height="150" /></a>
+    <a href="https://www.csu.edu.au/research/ilws/team/profiles/members/dale-nimmo" target="_blank" rel="noopener"><img src="/wp-content/uploads/2017/08/dale-nimmo.jpg?w=150" alt="Dr Dale Nimmo (CSU)" width="150" height="150" /></a>
     <figcaption>Dr Dale Nimmo (CSU)</figcaption>
   </figure>
   <figure>

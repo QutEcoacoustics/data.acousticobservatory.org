@@ -8,10 +8,10 @@ point_ids:
   - 231
   - 232
 images:
-  - /wp-content/uploads/2019/10/GWWL_2012_Credo-Charlies-dam-Salmon-gum-saltbush-Feb11-2_Logos-1.jpg
-  - /wp-content/uploads/2019/10/GWWL_2013_DSC_0051_Logos-1.jpg
-  - /wp-content/uploads/2019/10/GWWL_2013_tower_DSC_0243_Logos-1.jpg
-  - /wp-content/uploads/2019/10/GWW_150912-emus_Logos-1.jpg
+  - /wp-content/uploads/2019/10/GWWL_2012_Credo-Charlies-dam-Salmon-gum-saltbush-Feb11-2_Logos.jpg
+  - /wp-content/uploads/2019/10/GWWL_2013_DSC_0051_Logos.jpg
+  - /wp-content/uploads/2019/10/GWWL_2013_tower_DSC_0243_Logos.jpg
+  - /wp-content/uploads/2019/10/GWW_150912-emus_Logos.jpg
 ecoregion: "Mediterranean forests, woodlands and scrubs"
 summary: "The Great Western Woodlands (GWW) comprises a 16-million-hectare mosaic of temperate woodland, heathland and mallee vegetation in south-west Western Australia. It is the largest remaining intact temperate or 'Mediterranean' woodland in the world and can survive on as little as 250 mm of annual rainfall. The SuperSite comprises temperate woodland, heathland and mallee vegetation. The region has remained relatively intact since European settlement, owing to variable rainfall and a lack of readily accessible groundwater. Other temperate woodlands around the world have become highly fragmented and degraded through agricultural use. The GWW provides a unique opportunity to study how semi-arid woodland ecosystems function at site and landscape scales, and how naturally functioning, intact ecosystems can adapt to climate change. The woodlands also offer significant potential to inform climate-resilient restoration of the Western Australian wheatbelt. CSIRO manages research at the GWW in collaboration with the Department of Parks and Wildlife WA, land managers and Traditional Owners. The GWW is also home to the Great Western Woodlands TERN SuperSite."
 ---

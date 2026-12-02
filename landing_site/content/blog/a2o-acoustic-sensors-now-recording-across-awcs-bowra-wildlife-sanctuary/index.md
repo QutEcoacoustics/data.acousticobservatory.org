@@ -15,10 +15,10 @@ url: "/2020/01/15/a2o-acoustic-sensors-now-recording-across-awcs-bowra-wildlife-
 aliases:
   - "/blog-2/a2o-acoustic-sensors-now-recording-across-awcs-bowra-wildlife-sanctuary/"
 images:
-  - "/wp-content/uploads/2019/10/20190813_105925.jpg"
+  - "/wp-content/uploads/2019/08/20190813_105925.jpg"
   - "/wp-content/uploads/2019/10/IMG_20190812_164116521.jpg"
   - "/wp-content/uploads/2019/10/IMG_20190813_110506713.jpg"
-  - "/wp-content/uploads/2019/10/IMG_20190812_164809057.jpg"
+  - "/wp-content/uploads/2019/08/IMG_20190812_164809057.jpg"
 image_layout:
   - [[1], [2, 3]]
   - [[4]]

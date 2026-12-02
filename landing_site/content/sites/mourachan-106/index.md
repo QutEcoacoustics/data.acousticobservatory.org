@@ -8,9 +8,9 @@ point_ids:
   - 423
   - 424
 images:
-  - /wp-content/uploads/2021/08/Mourachan-Wet-B-East-rotated.jpg
-  - /wp-content/uploads/2021/08/M106-421-Mourachan-Dry-B-North-rotated.jpg
-  - /wp-content/uploads/2021/08/WB106423-Thomby-Dry-Sensor-rotated.jpg
+  - /wp-content/uploads/2021/08/Mourachan-Wet-B-East.jpg
+  - /wp-content/uploads/2021/08/M106-421-Mourachan-Dry-B-North.jpg
+  - /wp-content/uploads/2021/08/WB106423-Thomby-Dry-Sensor.jpg
 ecoregion: "Tropical and subtropical grasslands, savannas and shrublands"
 summary: "Mourachan is a large 47,000 hectare property protecting a mosaic of significant and endangered remnant ecosystems in Queensland's brigalow belt. The site is home to a range of arid animal and plant species."
 ---

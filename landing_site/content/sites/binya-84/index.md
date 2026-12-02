@@ -8,9 +8,9 @@ point_ids:
   - 335
   - 336
 images:
-  - /wp-content/uploads/2021/08/IMG_4260-rotated.jpg
+  - /wp-content/uploads/2021/08/IMG_4260.jpg
   - /wp-content/uploads/2021/08/IMG_4255.jpg
-  - /wp-content/uploads/2021/08/IMG_4262-rotated.jpg
+  - /wp-content/uploads/2021/08/IMG_4262.jpg
 ecoregion: "Temperate grasslands, savannas and shrublands"
 summary: "Binya is an active state forest of 4300 hectares with a mostly intact southern Australian woodland bird community."
 ---

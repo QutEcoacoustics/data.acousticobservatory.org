@@ -8,10 +8,10 @@ point_ids:
   - 139
   - 140
 images:
-  - /wp-content/uploads/2021/08/East-245-5-rotated.jpg
-  - /wp-content/uploads/2021/08/Sensor-245-5-installation-rotated.jpg
-  - /wp-content/uploads/2021/08/South-334-2-rotated.jpg
-  - /wp-content/uploads/2021/08/West-241-5-rotated.jpg
+  - /wp-content/uploads/2021/08/East-245-5.jpg
+  - /wp-content/uploads/2021/08/Sensor-245-5-installation.jpg
+  - /wp-content/uploads/2021/08/South-334-2.jpg
+  - /wp-content/uploads/2021/08/West-241-5.jpg
 ecoregion: "Tropical and subtropical grasslands, savannas and shrublands"
 summary: "Townsville Town Common Conservation Park is found close to the centre of Townsville. The reserve is composed of lagoons, seasonal wetlands, coastal woodlands and beaches with rocky headlands. Tributaries of the Bohle River cross the park. Up to 280 bird species have been recorded in the area, including Magpie Geese and Brolgas."
 ---

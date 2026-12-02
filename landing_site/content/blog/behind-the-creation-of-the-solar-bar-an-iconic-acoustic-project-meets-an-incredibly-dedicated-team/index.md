@@ -71,7 +71,7 @@ It is this cross-over point that is most likely to be problematic for the projec
 
 The waterproof seal around the rim of the box is one of the most important features of the Solar BAR. If scientists don’t seal the box properly after changing over the SD cards, it can result in moisture damage.
 
-{{< figure src="/wp-content/uploads/2021/10/thumbnail_Image-3-David-and-Paul.jpg" alt="Paul Roe and David Tucker from QUT checking a Solar BAR to collect new data recordings" caption="Paul Roe and David Tucker from QUT checking a Solar BAR to collect new data recordings" >}}
+{{< figure src="/wp-content/uploads/2019/11/abc-image_2.jpg" alt="Paul Roe and David Tucker from QUT checking a Solar BAR to collect new data recordings" caption="Paul Roe and David Tucker from QUT checking a Solar BAR to collect new data recordings" >}}
 
 Even a leaf or small twig caught in the seal can allow extra moisture to build up inside, causing corrosion and potentially leading to a short circuit. To mitigate this risk, all the electronics are coated in waterproof acrylic, and there is dedicated space inside the recorder box for desiccant sachets, which absorb condensation. These sachets must also be replaced periodically to ensure optimal performance.
 

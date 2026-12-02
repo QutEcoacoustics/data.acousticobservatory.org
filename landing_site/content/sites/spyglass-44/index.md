@@ -9,8 +9,8 @@ point_ids:
   - 175
 images:
   - /wp-content/uploads/2021/08/20200120_130121.jpg
-  - /wp-content/uploads/2021/08/20200120_140847.jpg
-  - /wp-content/uploads/2021/08/20200120_141148-rotated.jpg
+  - /wp-content/uploads/2021/07/20200120_140847.jpg
+  - /wp-content/uploads/2021/08/20200120_141148.jpg
   - /wp-content/uploads/2021/08/20200120_144806.jpg
 ecoregion: "Tropical and subtropical grasslands, savannas and shrublands"
 summary: "Spyglass Beef Research Facility is a 38000 hectare cattle station and research facility. Spyglass plays an important role in the development of tropical and subtropical beef production and ecosystem management, and provides education and training programs."

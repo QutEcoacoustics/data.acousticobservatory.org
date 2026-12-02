@@ -21,7 +21,7 @@ aliases:
 images:
   - "/wp-content/uploads/2019/10/a20_serf-seqp-samford_dry-A_sensor.jpg"
   - "/wp-content/uploads/2019/10/IMG_20190408_123021843_HDR.jpg"
-  - "/wp-content/uploads/2019/10/asn_SEQP_veg_lai_samford_transect4_30m_20141111.jpg"
+  - "/wp-content/uploads/2019/06/asn_SEQP_veg_lai_samford_transect4_30m_20141111.jpg"
   - "/wp-content/uploads/2019/10/powerful-owl_2.jpg"
 image_layout:
   - [[1], [2, 3]]

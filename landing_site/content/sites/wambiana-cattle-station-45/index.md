@@ -9,8 +9,8 @@ point_ids:
   - 180
 images:
   - /wp-content/uploads/2021/07/20191127_140922.jpg
-  - /wp-content/uploads/2021/07/20191127_123113-rotated.jpg
-  - /wp-content/uploads/2021/07/20191127_145429-rotated.jpg
+  - /wp-content/uploads/2021/07/20191127_123113.jpg
+  - /wp-content/uploads/2021/07/20191127_145429.jpg
 ecoregion: "Tropical and subtropical grasslands, savannas and shrublands"
 summary: "Wambiana Cattle Station is a working cattle station, educational facility, and tourism operator. Wambiana Cattle Station hosts a long-term grazing trial and provides an outdoor laboratory for the research of native invertebrates and broader biodiversity across multiple ecosystems."
 ---
