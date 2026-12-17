@@ -1,0 +1,11 @@
+# Selected values are managed from the instance about.yml.
+theme: "user_documentation"
+baseURL: "https://docs.acousticobservatory.org/"
+title: "A2O user documentation"
+
+params:
+  brand_name: "A2O"
+  brand_article: "the"
+  client_domain: "https://data.acousticobservatory.org"
+  api_domain: "https://api.acousticobservatory.org"
+  primary_color: "#304f3b"
