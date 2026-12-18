@@ -138,13 +138,25 @@ url: "/use-cases/"
 <!-- /wp:column -->
 
 <!-- wp:column -->
-<div class="wp-block-column"><!-- wp:paragraph -->
-<p>To determine the ability of the A2O to be useful for monitoring threatened species, we are currently searching all sites for the presence of vocal vertebrate species listed on the EPBC Act List of Threatened Fauna. This work is a follow-up to our recently published research note in Austral Ecology (<em>Can an acoustic observatory contribute to the conservation of threatened species?</em> See:&nbsp;<a href="https://urldefense.com/v3/__https://doi.org/10.1111/aec.13398__;!!NVzLfOphnbDXSw!C4oZew8u1cN8jkDH0JpUT3x5lQxzZosKL2YxpG3V9afb-5BVSMEYWeeCRmyYK-0q1utKU-uA6wwyKdSDGy4W-_YAL-3hLSUDZRon$" target="_blank" rel="noreferrer noopener">https://doi.org/10.1111/aec.13398</a>).</p>
-<!-- /wp:paragraph -->
+<div class="wp-block-column"><!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li>We determined the ability of the A2O to support threatened species monitoring by searching all sites for vocal vertebrate species listed on the EPBC Act List of Threatened Fauna. This work is reported in <em>Needle in a haystack: Searching for threatened species using an acoustic observatory</em> (<a href="https://doi.org/10.1016/j.ecoinf.2026.103850" target="_blank" rel="noreferrer noopener">doi:10.1016/j.ecoinf.2026.103850</a>), by Slade Allen-Ankins, Paul Roe and Lin Schwarzkopf.</li>
+<!-- /wp:list-item -->
 
-<!-- wp:paragraph -->
-<p>We have also developed call recognisers for the Red fox and the Dingo and are investigating their distribution across A2O sites as well as potential interactions between the two species and environmental drivers of their occurrence.</p>
-<!-- /wp:paragraph -->
+<!-- wp:list-item -->
+<li>We are examining seasonal and latitudinal variation in soundscape patterns across the network using acoustic indices. (Slade Allen-Ankins, Myles Menz and Lin Schwarzkopf)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>We are creating validated time series for many bird species to improve monitoring capabilities across the network. (Slade Allen-Ankins, Nick Friedman and Lin Schwarzkopf)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>We are examining seasonal activity patterns of cicadas at A2O sites in north Queensland. (Scarlett Zhu, Slade Allen-Ankins, Myles Menz and Lin Schwarzkopf)</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
 
 <!-- wp:jetpack/contact-info -->
 <div class="wp-block-jetpack-contact-info"><!-- wp:jetpack/email {"email":"slade.allenankins@jcu.edu.au"} -->
@@ -168,7 +180,7 @@ url: "/use-cases/"
 <div class="wp-block-group alignwide"><!-- wp:columns {"align":"wide"} -->
 <div class="wp-block-columns alignwide"><!-- wp:column {"width":"40%"} -->
 <div class="wp-block-column" style="flex-basis:40%"><!-- wp:heading {"fontSize":"large"} -->
-<h2 class="wp-block-heading has-large-font-size">Sebastian Hoefer</h2>
+<h2 class="wp-block-heading has-large-font-size">Dr Sebastian Hoefer</h2>
 <!-- /wp:heading -->
 
 <!-- wp:heading {"level":4} -->
@@ -177,10 +189,30 @@ url: "/use-cases/"
 <!-- /wp:column -->
 
 <!-- wp:column -->
-<div class="wp-block-column"><!-- wp:paragraph -->
-<p>Evaluating the efficacy of passive acoustic monitoring for biodiversity assessments of Australian mammals, frogs, birds, and reptiles.</p>
-<!-- /wp:paragraph -->
+<div class="wp-block-column"><!-- wp:list -->
+<ul class="wp-block-list">
+<!-- wp:list-item -->
+<li>Demonstrated that long-term passive acoustic monitoring using BirdNET embeddings detects greater frog species richness at substantially lower cost than observer-based monitoring, while showing that the methods are complementary. This work is published in <em>Passive acoustic monitoring outperforms observer-based methods for Australian frog communities</em> (<a href="https://doi.org/10.1002/ecog.08717" target="_blank" rel="noreferrer noopener">doi:10.1002/ecog.08717</a>).</li>
+<!-- /wp:list-item -->
 
+<!-- wp:list-item -->
+<li>Examined the effectiveness of passive acoustic monitoring for comprehensive large-scale, long-term assessments of terrestrial mammal biodiversity. This work is published in <em>Sensors versus surveyors: Comparing passive acoustic monitoring, camera trapping and observer‐based monitoring for terrestrial mammals</em> (<a href="https://doi.org/10.1111/2041-210X.70169" target="_blank" rel="noreferrer noopener">doi:10.1111/2041-210X.70169</a>).</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Evaluated PAM in combination with BirdNET for large-scale, long-term bird biodiversity assessments, compared to dawn and nocturnal in-person surveys. This work is published in <em>Passive acoustic monitoring predicts higher avian diversity metrics than traditional bird surveys across multiple Australian bioregions</em> (<a href="https://doi.org/10.1016/j.ecolind.2025.114533" target="_blank" rel="noreferrer noopener">doi:10.1016/j.ecolind.2025.114533</a>).</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Examined the effectiveness of diverse survey methods for assessing reptile biodiversity in the open eucalypt woodlands of eastern Australia over an extensive temporal and spatial scale. This work is published in <em>Diverse methods for diverse systems: a large-scale comparison of reptile sampling methods</em> (<a href="https://doi.org/10.1655/Herpetologica-D-23-00022.1" target="_blank" rel="noreferrer noopener">doi:10.1655/Herpetologica-D-23-00022.1</a>).</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>We have also developed call recognisers for red foxes, dingos and cats and are investigating their distribution across A2O sites as well as potential interactions between the three species and environmental drivers of their occurrence.</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+  
 <!-- wp:jetpack/contact-info -->
 <div class="wp-block-jetpack-contact-info"><!-- wp:jetpack/email {"email":"sebastian.hoefer@my.jcu.edu.au"} -->
 <div class="wp-block-jetpack-email"><a href="mailto:sebastian.hoefer@my.jcu.edu.au">sebastian.hoefer@my.jcu.edu.au</a></div>
